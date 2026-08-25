@@ -1,28 +1,19 @@
 package model;
-
 import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
 
 public class Profile {
-
     private int id;
-
     private String lastNameJp;
     private String firstNameJp;
-
     private String lastNameKana;
     private String firstNameKana;
-
     private String firstNameEn;
     private String lastNameEn;
-
     private LocalDate birthday;
-
     private List<String> favoriteFoods;
-
     private String animalType;
-
 
     public Profile() {
         this.favoriteFoods = new ArrayList<>();
